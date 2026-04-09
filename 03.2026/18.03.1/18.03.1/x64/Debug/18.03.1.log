@@ -1,0 +1,5 @@
+﻿  18.03.1.cpp
+C:\Users\vital\source\repos\18.03.1\18.03.1\18.03.1.cpp(17,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\vital\source\repos\18.03.1\18.03.1\18.03.1.cpp(23,13): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+C:\Users\vital\source\repos\18.03.1\18.03.1\18.03.1.cpp(29,15): warning C4305: 'initializing': truncation from 'double' to 'float'
+  18.03.1.vcxproj -> C:\Users\vital\source\repos\18.03.1\x64\Debug\18.03.1.exe

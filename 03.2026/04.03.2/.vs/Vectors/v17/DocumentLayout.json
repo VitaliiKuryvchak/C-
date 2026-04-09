@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vital\\source\\repos\\Vectors\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{618E3E7B-B707-4F77-95BA-9B147186BC8D}|Vectors\\Vectors.vcxproj|C:\\Users\\vital\\source\\repos\\Vectors\\Vectors\\Vectors.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{618E3E7B-B707-4F77-95BA-9B147186BC8D}|Vectors\\Vectors.vcxproj|solutionrelative:Vectors\\Vectors.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Vectors.cpp",
+              "DocumentMoniker": "C:\\Users\\vital\\source\\repos\\Vectors\\Vectors\\Vectors.cpp",
+              "RelativeDocumentMoniker": "Vectors\\Vectors.cpp",
+              "ToolTip": "C:\\Users\\vital\\source\\repos\\Vectors\\Vectors\\Vectors.cpp",
+              "RelativeToolTip": "Vectors\\Vectors.cpp",
+              "ViewState": "AQIAADMAAAAAAAAAAAAAAD4AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-04T12:32:14.379Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

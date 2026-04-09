@@ -1,0 +1,4 @@
+﻿  18.03.new.cpp
+C:\Users\vital\source\repos\18.03.new\18.03.new\18.03.new.cpp(54,14): warning C4305: 'argument': truncation from 'double' to 'float'
+C:\Users\vital\source\repos\18.03.new\18.03.new\18.03.new.cpp(59,6): warning C4101: 'id': unreferenced local variable
+  18.03.new.vcxproj -> C:\Users\vital\source\repos\18.03.new\x64\Debug\18.03.new.exe
